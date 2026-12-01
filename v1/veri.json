@@ -857,6 +857,17 @@
  ],
  "announcements": [
   {
+   "id": "spk-basin-tefasta-ve-tefas-disi-dagitim-kanallarinda-alim-ve-satima-kapali-fonlara-ve-kuru",
+   "date": "2026-12-01",
+   "kind": "duyuru",
+   "source": "spk",
+   "notify": true,
+   "v": 2,
+   "title": "SPK: TEFAS’ta ve TEFAS Dışı Dağıtım Kanallarında Alım ve Satıma Kapalı Fonlara ve Kurulumuzca Hazırlanan Yatırımcı Bilgi Merkezine İlişkin Basın Duyurusu",
+   "body": "Kurul Karar Organı’nın 17.09.2026 tarihli kararları uyarınca TEFAS’ta ve TEFAS dışında alım ve satım yönünde işleme kapatılan fonlardan; A1 Capital Portföy Yönetimi A.Ş., Bulls Portföy Yönetimi A.Ş.",
+   "url": "https://spk.gov.tr/duyurular/basin-duyurulari/2026/tefasta-ve-tefas-disi-dagitim-kanallarinda-alim-ve-satima-kapali-fonlara-ve-kurulumuzca-hazirlanan-yatirimci-bilgi-merkezine-iliskin-basin-duyurusu"
+  },
+  {
    "id": "spk-bulten-2026-87",
    "date": "2026-12-01",
    "kind": "duyuru",
