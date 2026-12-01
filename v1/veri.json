@@ -857,6 +857,17 @@
  ],
  "announcements": [
   {
+   "id": "spk-bulten-2026-87",
+   "date": "2026-12-01",
+   "kind": "duyuru",
+   "source": "spk",
+   "notify": true,
+   "title": "SPK Bülteni 2026/87",
+   "v": 2,
+   "body": "2026/87 sayılı SPK Bülteni. İçinde geçen kurucular: Tera. Bu şirket adlarının geçtiği yerlerin yakınında idari para cezası, suç duyurusu ya da işlem yasağı ifadeleri var; ayrıntı için bülteni aç.",
+   "url": "https://spk.gov.tr/data/6b0e65438f95db11440f11cc/2026-87-.pdf"
+  },
+  {
    "id": "spk-bulten-2026-86",
    "date": "2026-11-27",
    "kind": "duyuru",
