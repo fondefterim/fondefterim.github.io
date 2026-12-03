@@ -857,6 +857,17 @@
  ],
  "announcements": [
   {
+   "id": "spk-bulten-2026-88",
+   "date": "2026-12-03",
+   "kind": "duyuru",
+   "source": "spk",
+   "notify": true,
+   "title": "SPK Bülteni 2026/88",
+   "v": 2,
+   "body": "2026/88 sayılı SPK Bülteni. Fon tasfiye süreciyle ilgili ifadeler geçiyor.",
+   "url": "https://spk.gov.tr/data/6b11d6298f95db283010139d/2026-88.pdf"
+  },
+  {
    "id": "spk-basin-tefasta-ve-tefas-disi-dagitim-kanallarinda-alim-ve-satima-kapali-fonlara-ve-kuru",
    "date": "2026-12-01",
    "kind": "duyuru",
