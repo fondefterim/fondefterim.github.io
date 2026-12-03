@@ -1,0 +1,34 @@
+name: TÜFE
+
+on:
+  schedule:
+    # TÜİK aylık TÜFE'yi ayın 3'ünde 10:00'da açıklar; TCMB sayfası birkaç saat içinde güncellenir.
+    - cron: "15 9 * * *"    # her gün 12:15 TSİ (yeni ay yoksa bir şey yapmaz)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: site-yazma
+  cancel-in-progress: false
+
+jobs:
+  tufe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: TÜFE'yi çek
+        run: python3 araclar/tufe_guncelle.py
+      - name: Değiştiyse kaydet ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "fondefterim"
+          git config user.email "fondefterim@users.noreply.github.com"
+          git add v1/tufe.json
+          git commit -m "TÜFE"
+          git pull --rebase origin main && git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
