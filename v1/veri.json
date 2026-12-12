@@ -858,6 +858,16 @@
  ],
  "announcements": [
   {
+   "id": "ytm-58",
+   "date": "2026-12-12",
+   "kind": "duyuru",
+   "source": "ytm",
+   "notify": true,
+   "title": "YTM duyurusu (Tera Yatırım Menkul Değerler AŞ)",
+   "body": "Tera Yatırım Menkul Değerler AŞ'nin (Tera Yatırım) bazı müşterilerinin güncel IBAN bilgileri Tera Yatırım nezdinde bulunmadığı için Türkiye İş Bankası AŞ tarafından 7596 sayılı Kanun kapsamında…",
+   "url": "https://www.ytm.gov.tr/Home/Duyuru/58"
+  },
+  {
    "id": "spk-bulten-2026-88",
    "date": "2026-12-03",
    "kind": "duyuru",
