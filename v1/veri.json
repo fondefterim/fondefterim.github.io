@@ -858,6 +858,17 @@
  ],
  "announcements": [
   {
+   "id": "spk-bulten-2026-91",
+   "date": "2026-12-16",
+   "kind": "duyuru",
+   "source": "spk",
+   "notify": true,
+   "title": "SPK Bülteni 2026/91",
+   "v": 2,
+   "body": "2026/91 sayılı SPK Bülteni. Fon tasfiye süreciyle ilgili ifadeler geçiyor.",
+   "url": "https://spk.gov.tr/data/6b21b2748f95db085cb3c92e/2026-91.pdf"
+  },
+  {
    "id": "ytm-58",
    "date": "2026-12-12",
    "kind": "duyuru",
