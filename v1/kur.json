@@ -1,34 +1,34 @@
 {
  "format": 1,
  "source": "TCMB",
- "date": "2026-12-15",
- "bulletin": "2026/236",
- "previousDate": "2026-12-14",
- "fetchedAt": "2026-12-16T06:09:21Z",
+ "date": "2026-12-16",
+ "bulletin": "2026/237",
+ "previousDate": "2026-12-15",
+ "fetchedAt": "2026-12-16T21:26:08Z",
  "rates": [
   {
    "code": "USD",
    "name": "ABD Doları",
    "unit": 1,
-   "buying": 51.1632,
-   "selling": 51.2554,
-   "previousSelling": 51.2305
+   "buying": 51.1883,
+   "selling": 51.2805,
+   "previousSelling": 51.2554
   },
   {
    "code": "EUR",
    "name": "Euro",
    "unit": 1,
-   "buying": 54.9301,
-   "selling": 55.029,
-   "previousSelling": 55.1522
+   "buying": 54.885,
+   "selling": 54.9839,
+   "previousSelling": 55.029
   },
   {
    "code": "GBP",
    "name": "İngiliz Sterlini",
    "unit": 1,
-   "buying": 65.543,
-   "selling": 65.8847,
-   "previousSelling": 66.1551
+   "buying": 65.2933,
+   "selling": 65.6337,
+   "previousSelling": 65.8847
   }
  ]
 }
