@@ -880,6 +880,35 @@
    "url": "https://spk.gov.tr/duyurular/basin-duyurulari/2026/yatirim-fonlarina-iliskin-rehberin-4-3-maddesindeki-portfoy-ve-yatirim-sinirlamalari-ile-pay-sahipligi-bildirimlerine-dair-basin-duyurusu"
   },
   {
+   "id": "spk-basin-bilgilendirme_28122026",
+   "date": "2026-12-28",
+   "kind": "duyuru",
+   "source": "spk",
+   "notify": true,
+   "v": 2,
+   "title": "SPK: 17.09.2026 ve 26.10.2026 Tarihli Kurul Kararlarıyla Tasfiyesine Karar Verilen Yatırım Fonları ile İlgili Bilgilendirme",
+   "body": "Kurulumuzun 17.09.2026 tarihli kararları ile A1 Capital Portföy Yönetimi AŞ, Atlas Portföy Yönetimi AŞ, Bulls Portföy Yönetimi AŞ, Hedef Portföy Yönetimi AŞ, Pardus Portföy Yönetimi AŞ, Pusula…",
+   "url": "https://spk.gov.tr/duyurular/basin-duyurulari/2026/bilgilendirme_28122026",
+   "funds": [
+    "THF",
+    "DOH",
+    "PBH",
+    "PHB",
+    "PKM",
+    "PDG",
+    "GCD",
+    "KHD",
+    "BAC",
+    "AP4",
+    "KLH",
+    "LAI",
+    "LGO",
+    "UHS",
+    "BTJ",
+    "AP5"
+   ]
+  },
+  {
    "id": "spk-bulten-2026-92",
    "date": "2026-12-22",
    "kind": "duyuru",
