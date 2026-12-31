@@ -858,6 +858,27 @@
  ],
  "announcements": [
   {
+   "id": "ytm-59",
+   "date": "2026-12-31",
+   "kind": "duyuru",
+   "source": "ytm",
+   "notify": true,
+   "title": "YTM: Tera Yatırım Menkul Değerler AŞ - Tazmin Talep Başvuruları",
+   "body": "Merkezimizin 13.11.2026 tarihli duyurusunda ( https://www.ytm.gov.tr/Home/Duyuru/57 ) özetle, Tera Yatırım Menkul Değerler AŞ'nin (Tera Yatırım) yatırımcıları tarafından, tazmin başvuru formu ve…",
+   "url": "https://www.ytm.gov.tr/Home/Duyuru/59"
+  },
+  {
+   "id": "spk-bulten-2026-94",
+   "date": "2026-12-31",
+   "kind": "duyuru",
+   "source": "spk",
+   "notify": true,
+   "title": "SPK Bülteni 2026/94",
+   "v": 2,
+   "body": "2026/94 sayılı SPK Bülteni. Fon tasfiye süreciyle ilgili ifadeler geçiyor.",
+   "url": "https://spk.gov.tr/data/6b3670758f95db1510dd8d26/2026-94.pdf"
+  },
+  {
    "id": "spk-bulten-206-93",
    "date": "2026-12-29",
    "kind": "duyuru",
